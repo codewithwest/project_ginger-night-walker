@@ -696,8 +696,6 @@ export default function App() {
       <main className="workspace">
         <section className="welcome">
           <div>
-            <div className="eyebrow">PERSONAL AUTOMATION, WITH GUARDRAILS</div>
-            <h1>Make it happen.</h1>
             <p>
               Set an objective. Ginger Night Walker plans the steps, works within its
               permissions, and brings back the result.
